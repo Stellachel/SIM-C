@@ -3,6 +3,8 @@ Cepat, karena sebagian besar operasi berjalan secara lokal
 Aman, setiap data di-hash menggunakan SHA-1
 Branching yang mudah, membuat dan menggabungkan branch sangat ringan
 Terdistribusi, setiap developer punya salinan penuh repository
-Gratis dan Open Source, dapat diakses semua orang
+Gratis dan Open Source, 
 Git adalah Distributed Version Control System yang paling populer di dunia. Git dibuat oleh Linus
 Torvalds pada tahun 2005 untuk mengelola pengembangan kernel Linux
+Version Control System adalah sistem yang merekam setiap update pada file atau sekumpulan file
+dari waktu ke waktu sehingga user bisa kembali ke versi tertentu.
