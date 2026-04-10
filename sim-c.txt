@@ -1,0 +1,6 @@
+Mengapa Git Digunakan?
+Cepat, karena sebagian besar operasi berjalan secara lokal
+Aman, setiap data di-hash menggunakan SHA-1
+Branching yang mudah, membuat dan menggabungkan branch sangat ringan
+Terdistribusi, setiap developer punya salinan penuh repository
+Gratis dan Open Source, dapat diakses semua orang
